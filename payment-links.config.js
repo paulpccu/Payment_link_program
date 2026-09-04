@@ -208,7 +208,7 @@
         name: "THE UNITED VETERANS OF AMERICA PAC",
         abbreviation: "UNVET",
         keys: ["unvet","united veterans of america"],
-        paymentUrl: ""
+        paymentUrl: "https://donorprocess.com/merchant/united-veterans-of-america-pac/"
       },
       {
         name: "VETERANS ASSISTANCE ACTION FUND PAC",
