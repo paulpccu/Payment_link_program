@@ -232,7 +232,7 @@
         name: "VOLUNTEER FIREFIGHTERS SUPPORT COMMITTEE PAC",
         abbreviation: "VOFFSC",
         keys: ["voffsc","volunteer firefighters support committee"],
-        paymentUrl: ""
+        paymentUrl: "https://cpfpac.lovable.app/voffsc"
       }
     ]
   };
