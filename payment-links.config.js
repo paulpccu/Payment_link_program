@@ -58,13 +58,13 @@
         name: "DARE DRUG ABUSE RESISTANCE EDUCATION",
         abbreviation: "DARE",
         keys: ["dare","drug abuse resistance education"],
-        paymentUrl: "https://donorprocess.com/merchant/dare/"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/dare"
       },
       {
         name: "FIREFIGHTERS CHARITABLE FOUNDATION",
         abbreviation: "FCF",
         keys: ["fcf","firefighters charitable foundation"],
-        paymentUrl: "https://donorprocess.com/?merchant=firefighters-charitable-foundation"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/fcf"
       },
       {
         name: "FIREFIGHTERS SUPPORT ALLIANCE",
@@ -76,7 +76,7 @@
         name: "FLORIDA POLICE AND TROOPERS ASSOCIATION",
         abbreviation: "FLPTA",
         keys: ["flpta","florida police and troopers association"],
-        paymentUrl: "https://donorprocess.com/merchant/florida-police-and-troopers-association/"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/flpta"
       },
       {
         name: "HANDICAPPED VETERANS SERVICE INITIATIVE PAC",
@@ -118,7 +118,7 @@
         name: "NATIONAL FALLEN OFFICER FOUNDATION",
         abbreviation: "NFOF",
         keys: ["nfof","national fallen officer foundation","national fallen officers foundation"],
-        paymentUrl: "https://donorprocess.com/merchant/national-fallen-officers-foundation/"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/nfof"
       },
       {
         name: "NATIONAL POLICE SUPPORT FUND",
@@ -154,7 +154,7 @@
         name: "POLICE AND TROOPERS RELIEF FOUNDATION",
         abbreviation: "PTRF",
         keys: ["ptrf","police and troopers relief foundation"],
-        paymentUrl: "https://donorprocess.com/merchant/police-and-troopers-relief-foundation/"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/ptrf"
       },
       {
         name: "POLICE OFFICERS ACTION COMMITTEE PAC",
@@ -190,7 +190,7 @@
         name: "TEXAS FALLEN OFFICER FOUNDATION",
         abbreviation: "TXFOF",
         keys: ["txfof","texas fallen officer foundation","texas fallen officers foundation"],
-        paymentUrl: "https://donorprocess.com/merchant/texas-fallen-officers-foundation/"
+        paymentUrl: "https://crown-giving-made-easy.lovable.app/txfof"
       },
       {
         name: "THE POLICE ASSOCIATION OF VIRGINIA",
