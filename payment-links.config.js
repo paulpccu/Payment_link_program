@@ -10,7 +10,7 @@
         name: "AMERICAN COALITION FOR POLICE AND SHERIFFS PAC",
         abbreviation: "ACPS",
         keys: ["acps","american coalition for police and sheriffs","coalition for police and sheriffs pac","american coalition of police and sheriffs pac","coalition of police and sheriffs pac"],
-        paymentUrl: "https://donorprocess.com/merchant/acps/"
+        paymentUrl: "https://cpfpac.lovable.app/acps"
       },
       {
         name: "AMERICAN FIREFIGHTERS COALITION PAC",
@@ -28,7 +28,7 @@
         name: "AMERICAN VETERANS SUPPORT COMMITTEE PAC",
         abbreviation: "AVSC",
         keys: ["avsc","amvsc","american veterans support committee"],
-        paymentUrl: "https://donorprocess.com/merchant/american-veterans-support-committee-pac/"
+        paymentUrl: "https://cpfpac.lovable.app/avsc"
       },
       {
         name: "COALITION FOR HOMELESS AND DISABLED VETERANS PAC",
@@ -58,13 +58,13 @@
         name: "DARE DRUG ABUSE RESISTANCE EDUCATION",
         abbreviation: "DARE",
         keys: ["dare","drug abuse resistance education"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/dare"
+        paymentUrl: "https://donorprocess.com/merchant/dare/"
       },
       {
         name: "FIREFIGHTERS CHARITABLE FOUNDATION",
         abbreviation: "FCF",
         keys: ["fcf","firefighters charitable foundation"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/fcf"
+        paymentUrl: "https://donorprocess.com/?merchant=firefighters-charitable-foundation"
       },
       {
         name: "FIREFIGHTERS SUPPORT ALLIANCE",
@@ -76,7 +76,7 @@
         name: "FLORIDA POLICE AND TROOPERS ASSOCIATION",
         abbreviation: "FLPTA",
         keys: ["flpta","florida police and troopers association"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/flpta"
+        paymentUrl: "https://donorprocess.com/merchant/florida-police-and-troopers-association/"
       },
       {
         name: "HANDICAPPED VETERANS SERVICE INITIATIVE PAC",
@@ -88,7 +88,7 @@
         name: "LAW ENFORCEMENT AGAINST DRUGS",
         abbreviation: "LEAD",
         keys: ["lead","law enforcement against drugs"],
-        paymentUrl: "https://donorprocess.com/merchant/lead/"
+        paymentUrl: "https://cpfpac.lovable.app/LEAD"
       },
       {
         name: "MICHIGAN FRATERNAL ORDER OF POLICE FUND",
@@ -118,7 +118,7 @@
         name: "NATIONAL FALLEN OFFICER FOUNDATION",
         abbreviation: "NFOF",
         keys: ["nfof","national fallen officer foundation","national fallen officers foundation"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/nfof"
+        paymentUrl: "https://donorprocess.com/merchant/national-fallen-officers-foundation/"
       },
       {
         name: "NATIONAL POLICE SUPPORT FUND",
@@ -154,7 +154,7 @@
         name: "POLICE AND TROOPERS RELIEF FOUNDATION",
         abbreviation: "PTRF",
         keys: ["ptrf","police and troopers relief foundation"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/ptrf"
+        paymentUrl: "https://donorprocess.com/merchant/police-and-troopers-relief-foundation/"
       },
       {
         name: "POLICE OFFICERS ACTION COMMITTEE PAC",
@@ -172,7 +172,7 @@
         name: "POLICE OFFICERS SUPPORT ASSOCIATION PAC",
         abbreviation: "POSA",
         keys: ["posa","police officers support association","police officers support association pac"],
-        paymentUrl: "https://donorprocess.com/merchant/posa2/"
+        paymentUrl: "https://donorprocess.com/merchant/police-officers-support-association-pac/"
       },
       {
         name: "POLICE OFFICERS SUPPORT COMMITTEE PAC",
@@ -190,7 +190,7 @@
         name: "TEXAS FALLEN OFFICER FOUNDATION",
         abbreviation: "TXFOF",
         keys: ["txfof","texas fallen officer foundation","texas fallen officers foundation"],
-        paymentUrl: "https://crown-giving-made-easy.lovable.app/txfof"
+        paymentUrl: "https://donorprocess.com/merchant/texas-fallen-officers-foundation/"
       },
       {
         name: "THE POLICE ASSOCIATION OF VIRGINIA",
@@ -220,13 +220,13 @@
         name: "VETERANS ASSOCIATION OF AMERICA",
         abbreviation: "VAA",
         keys: ["vaa","veterans association of america"],
-        paymentUrl: "https://donorprocess.com/merchant/vaa/"
+        paymentUrl: "https://cpfpac.lovable.app/vaa"
       },
       {
         name: "VOLUNTEER FIREFIGHTERS ALLIANCE",
         abbreviation: "VFA",
         keys: ["vfa","volunteer firefighters alliance"],
-        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=182392172339"
+        paymentUrl: "https://cpfpac.lovable.app/donate-live-2"
       },
       {
         name: "VOLUNTEER FIREFIGHTERS SUPPORT COMMITTEE PAC",
@@ -238,7 +238,7 @@
         name: "FIREFIGHTERS SUPPORT COUNCIL PAC",
         abbreviation: "FFSUPCNCL",
         keys: ["ffsupcncl","firefighter support council","firefighters support council"],
-        paymentUrl: "https://donorprocess.com/merchant/firefighters-support-council-pac/"
+        paymentUrl: ""
       }
     ]
   };
