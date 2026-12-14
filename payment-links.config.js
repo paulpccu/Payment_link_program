@@ -238,7 +238,7 @@
         name: "FIREFIGHTERS SUPPORT COUNCIL PAC",
         abbreviation: "FFSUPCNCL",
         keys: ["ffsupcncl","firefighter support council","firefighters support council"],
-        paymentUrl: ""
+        paymentUrl: "https://donorprocess.com/merchant/firefighters-support-council-pac/"
       }
     ]
   };
