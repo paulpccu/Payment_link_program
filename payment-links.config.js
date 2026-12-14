@@ -10,7 +10,7 @@
         name: "AMERICAN COALITION FOR POLICE AND SHERIFFS PAC",
         abbreviation: "ACPS",
         keys: ["acps","american coalition for police and sheriffs","coalition for police and sheriffs pac","american coalition of police and sheriffs pac","coalition of police and sheriffs pac"],
-        paymentUrl: "https://cpfpac.lovable.app/acps"
+        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=966342159956"
       },
       {
         name: "AMERICAN FIREFIGHTERS COALITION PAC",
@@ -28,7 +28,7 @@
         name: "AMERICAN VETERANS SUPPORT COMMITTEE PAC",
         abbreviation: "AVSC",
         keys: ["avsc","american veterans support committee"],
-        paymentUrl: "https://cpfpac.lovable.app/avsc"
+        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=311556999579"
       },
       {
         name: "COALITION FOR HOMELESS AND DISABLED VETERANS PAC",
@@ -88,7 +88,7 @@
         name: "LAW ENFORCEMENT AGAINST DRUGS",
         abbreviation: "LEAD",
         keys: ["lead","law enforcement against drugs"],
-        paymentUrl: "https://cpfpac.lovable.app/LEAD"
+        paymentUrl: "https://donorprocess.com/merchant/lead/"
       },
       {
         name: "MICHIGAN FRATERNAL ORDER OF POLICE FUND",
@@ -172,7 +172,7 @@
         name: "POLICE OFFICERS SUPPORT ASSOCIATION PAC",
         abbreviation: "POSA",
         keys: ["posa","police officers support association","police officers support association pac"],
-        paymentUrl: "https://donorprocess.com/merchant/police-officers-support-association-pac/"
+        paymentUrl: "https://donorprocess.com/merchant/posa2/"
       },
       {
         name: "POLICE OFFICERS SUPPORT COMMITTEE PAC",
@@ -220,13 +220,13 @@
         name: "VETERANS ASSOCIATION OF AMERICA",
         abbreviation: "VAA",
         keys: ["vaa","veterans association of america"],
-        paymentUrl: "https://cpfpac.lovable.app/vaa"
+        paymentUrl: "https://donorprocess.com/merchant/vaa/"
       },
       {
         name: "VOLUNTEER FIREFIGHTERS ALLIANCE",
         abbreviation: "VFA",
         keys: ["vfa","volunteer firefighters alliance"],
-        paymentUrl: "https://cpfpac.lovable.app/donate-live-2"
+        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=182392172339"
       },
       {
         name: "VOLUNTEER FIREFIGHTERS SUPPORT COMMITTEE PAC",
