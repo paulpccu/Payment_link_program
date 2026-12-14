@@ -10,7 +10,7 @@
         name: "AMERICAN COALITION FOR POLICE AND SHERIFFS PAC",
         abbreviation: "ACPS",
         keys: ["acps","american coalition for police and sheriffs","coalition for police and sheriffs pac","american coalition of police and sheriffs pac","coalition of police and sheriffs pac"],
-        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=966342159956"
+        paymentUrl: "https://donorprocess.com/merchant/acps/"
       },
       {
         name: "AMERICAN FIREFIGHTERS COALITION PAC",
