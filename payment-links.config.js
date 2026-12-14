@@ -27,8 +27,8 @@
       {
         name: "AMERICAN VETERANS SUPPORT COMMITTEE PAC",
         abbreviation: "AVSC",
-        keys: ["avsc","american veterans support committee"],
-        paymentUrl: "https://www.sagepayments.net/eftcart/forms/donate.asp?M_id=311556999579"
+        keys: ["avsc","amvsc","american veterans support committee"],
+        paymentUrl: "https://donorprocess.com/merchant/american-veterans-support-committee-pac/"
       },
       {
         name: "COALITION FOR HOMELESS AND DISABLED VETERANS PAC",
@@ -233,6 +233,12 @@
         abbreviation: "VOFFSC",
         keys: ["voffsc","volunteer firefighters support committee"],
         paymentUrl: "https://cpfpac.lovable.app/voffsc"
+      },
+      {
+        name: "FIREFIGHTERS SUPPORT COUNCIL PAC",
+        abbreviation: "FFSUPCNCL",
+        keys: ["ffsupcncl","firefighter support council","firefighters support council"],
+        paymentUrl: "https://donorprocess.com/merchant/firefighters-support-council-pac/"
       }
     ]
   };
